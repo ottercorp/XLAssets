@@ -3,14 +3,56 @@
   "endingSoonDays": 3,
   "events": [
     {
-      "title": "金碟游乐场庆典 2026",
-      "url": "https://actff1.web.sdo.com/20260501_goldsaucer/",
-      "startTime": "2026-05-01T14:00:00+08:00",
-      "endTime": "2026-05-18T23:59:59+08:00"
+      "title": "星芒节 2026",
+      "url": "https://ff14.huijiwiki.com/wiki/%E6%98%9F%E8%8A%92%E8%8A%82_2026",
+      "startTime": "2026-12-17T16:00:00+08:00",
+      "endTime": "2027-01-01T00:00:00+08:00"
     },
     {
-      "title": "萌新招待常驻活动",
-      "url": "https://actff1.web.sdo.com/recruit/",
+      "title": "莫古莫古★大收集 ~天文的行路 第2阶段~",
+      "url": "https://actff1.web.sdo.com/project/20261118mogmog/59xh7egc29ya/index.html",
+      "startTime": "2026-12-01T16:00:00+08:00",
+      "endTime": "2027-01-12T16:00:00+08:00"
+    },
+    {
+      "title": "魔光键影",
+      "url": "https://ff14.huijiwiki.com/wiki/%E9%AD%94%E5%85%89%E9%94%AE%E5%BD%B1",
+      "startTime": "2026-10-28T16:00:00+08:00",
+      "endTime": "2027-02-18T12:00:00+08:00"
+    },
+    {
+      "title": "8.0版本抢先体验典藏包限时折扣",
+      "url": "https://ff.web.sdo.com/web8/index.html#/newstab/newscont/394997",
+      "startTime": "2026-11-04T17:00:00+08:00",
+      "endTime": "2027-01-01T00:00:00+08:00"
+    },
+    {
+      "title": "《银海之天舟》性能测试软件截图活动",
+      "url": "https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396749",
+      "startTime": "2026-12-18T16:57:00+08:00",
+      "endTime": "2027-01-11T22:59:00+08:00"
+    },
+    {
+      "title": "《金曦冒险录·银冬将至》限时销售",
+      "url": "https://actff1.web.sdo.com/project/20261110evercoldcampaign/o3valaygjemh/index.html",
+      "startTime": "2026-11-16T16:00:00+08:00",
+      "endTime": "2027-02-18T12:00:00+08:00"
+    },
+    {
+      "title": "月卡启航计划",
+      "url": "https://actff1.web.sdo.com/20260704_CardBill/index.html#/index",
+      "startTime": "2026-07-25T18:00:00+08:00",
+      "endTime": "2027-03-01T14:00:00+08:00"
+    },
+    {
+      "title": "“维度漫游者套装”等联动道具限时上架",
+      "url": "https://ff.web.sdo.com/web8/index.html#/newstab/newscont/396284",
+      "startTime": "2026-12-04T16:00:00+08:00",
+      "endTime": "2027-04-04T15:00:00+08:00"
+    },
+    {
+      "title": "黄金的试炼",
+      "url": "https://ff.web.sdo.com",
       "startTime": "2026-01-01T00:00:00+08:00",
       "endTime": null
     }
